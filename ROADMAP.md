@@ -14,7 +14,7 @@ What we are working on, what comes next, and what we are exploring. The order fo
 
 ## Next
 
-- **Resume after a crash for direct downloads**: large single files restart where they stopped instead of from zero.
+- **Resume of large direct files in more cases**: since 1.0.90, a large file cut midway is resumed where it stopped when the site allows it; we are measuring how often this works before extending it.
 - **More course platforms**: Kajabi and Patreon next, with the same "whole course" card as on Skool and Teachable where the platform allows it.
 - **Online tools in more languages.**
 - **Resume after a browser crash for streams with a separate audio track in MPEG-TS** (1.0.79 covers single-track MPEG-TS and fMP4 streams).
