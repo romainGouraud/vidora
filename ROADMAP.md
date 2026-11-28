@@ -2,13 +2,14 @@
 
 What we are working on, what comes next, and what we are exploring. The order follows your votes: add a 👍 to [Ideas](https://github.com/romainGouraud/vidora/discussions/categories/ideas) and to [site requests](https://github.com/romainGouraud/vidora/issues?q=is%3Aopen+label%3Asite-request+sort%3Areactions-%2B1-desc).
 
-*Last updated: November 11, 2026.*
+*Last updated: November 28, 2026.*
 
 ## In progress
 
 - **Fewer failed downloads, from real failures**: each release starts from the anonymous error reports (no addresses, no file names) and fixes the most frequent causes first.
-- **Microsoft Edge Add-ons**: version 1.0.88 was submitted on November 11, 2026 and is under review; 1.0.87 stays available meanwhile.
-- **One video, one card**: a single card per video in the popup, with the quality choice and audio only in the same place, and fewer buttons.
+- **Microsoft Edge Add-ons**: version 1.0.90 was submitted on November 27, 2026 and is under review; 1.0.89 stays available meanwhile.
+- **The right video, first time**: on pages with several players, previews or separate sound tracks, the card offers the video you came for, with its sound.
+- **Capture while playing**: a clearer "Capture" offer on the in-page button for videos that cannot be fetched directly.
 - **Measuring what matters, privately**: a daily anonymous signal (no identifier, no address) to count active devices and check each fix, with a screen in Settings that shows exactly what is sent.
 
 ## Next
@@ -26,6 +27,10 @@ What we are working on, what comes next, and what we are exploring. The order fo
 Ideas move from Exploring to Next when they get votes and are technically possible.
 
 ## Recently shipped
+
+**1.0.90 (November 27, 2026)**: sound looked for in another quality when the chosen one is silent (HLS); large direct files resumed after a cut when the site allows it; long live streams saved in numbered parts; more patience with stuck segments; two relay defects behind some HLS 403 errors fixed and clearer messages for the others; fewer false "disk full" refusals; "Idea?" in the popup and "Suggest this site"; the privacy notice also on the welcome page; three security hardenings.
+
+**1.0.89 (November 21, 2026)**: one video = one card with a Download button and a quality or audio-only menu, in the popup and on the page; cancelled live streams keep what was recorded; live streams to MKV or MP3; sharper playback recording; live captures that no longer break playback; better detection of pages that play a video without a card; clear refusal of decoy and ad-waiting live playlists.
 
 **1.0.88 (November 11, 2026)**: large single-file videos (VK, OK.ru, Dzen) fetched in pieces to disk; stalled downloads detected in seconds instead of hanging; automatic resume of streaming downloads within two hours after a restart; fresh links picked up while you watch; clear messages instead of endless retries for downloads that cannot succeed; private browsing writes no page address to disk; many interface fixes.
 
