@@ -76,6 +76,12 @@ The honest compatibility list, with the reason when a site does not work, is on 
 - [How do I record a live stream?](https://github.com/romainGouraud/vidora/discussions/10)
 - [Does Vidora work on Edge, Brave, Opera or Firefox?](https://github.com/romainGouraud/vidora/discussions/11)
 
+## Guides
+
+- [How do I download an m3u8 (HLS) video in Chrome and save it as MP4?](docs/download-m3u8-hls-to-mp4.md)
+- [How do I download a Vimeo video that is embedded on another website?](docs/download-embedded-vimeo-video.md)
+- [How do I save the videos of an online course I paid for (Skool, Teachable)?](docs/save-online-course-videos.md)
+
 ## What Vidora will never do
 
 - **YouTube**: not supported, by Chrome Web Store policy.
