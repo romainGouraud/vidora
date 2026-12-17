@@ -28,6 +28,8 @@ Ideas move from Exploring to Next when they get votes and are technically possib
 
 ## Recently shipped
 
+**1.0.92 (December 2026)**: includes 1.0.91, never published on its own. The download button on videos keeps the sound of streams served as separate picture and sound; files with parts the site did not provide are marked incomplete; "Record the playback" offered when a site blocks a download; a pause with a clear message for sites that keep refusing, and a bounded wait on rate limits; one automatic relaunch of stalled HLS downloads; more reliable downloads on several public adult video sites, ads before the video skipped; certificate and proxy failures named; clearer failure messages; fewer duplicated frames from some HLS streams; no rating request in private browsing.
+
 **1.0.90 (November 27, 2026)**: sound looked for in another quality when the chosen one is silent (HLS); large direct files resumed after a cut when the site allows it; long live streams saved in numbered parts; more patience with stuck segments; two relay defects behind some HLS 403 errors fixed and clearer messages for the others; fewer false "disk full" refusals; "Idea?" in the popup and "Suggest this site"; the privacy notice also on the welcome page; three security hardenings.
 
 **1.0.89 (November 21, 2026)**: one video = one card with a Download button and a quality or audio-only menu, in the popup and on the page; cancelled live streams keep what was recorded; live streams to MKV or MP3; sharper playback recording; live captures that no longer break playback; better detection of pages that play a video without a card; clear refusal of decoy and ad-waiting live playlists.
