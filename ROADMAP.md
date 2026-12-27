@@ -2,12 +2,12 @@
 
 What we are working on, what comes next, and what we are exploring. The order follows your votes: add a 👍 to [Ideas](https://github.com/romainGouraud/vidora/discussions/categories/ideas) and to [site requests](https://github.com/romainGouraud/vidora/issues?q=is%3Aopen+label%3Asite-request+sort%3Areactions-%2B1-desc).
 
-*Last updated: November 28, 2026.*
+*Last updated: December 27, 2026.*
 
 ## In progress
 
 - **Fewer failed downloads, from real failures**: each release starts from the anonymous error reports (no addresses, no file names) and fixes the most frequent causes first.
-- **Microsoft Edge Add-ons**: version 1.0.90 was submitted on November 27, 2026 and is under review; 1.0.89 stays available meanwhile.
+- **Microsoft Edge Add-ons**: version 1.0.94 was submitted on December 27, 2026 and is under review; 1.0.92 stays available meanwhile.
 - **The right video, first time**: on pages with several players, previews or separate sound tracks, the card offers the video you came for, with its sound.
 - **Capture while playing**: a clearer "Capture" offer on the in-page button for videos that cannot be fetched directly.
 - **Measuring what matters, privately**: a daily anonymous signal (no identifier, no address) to count active devices and check each fix, with a screen in Settings that shows exactly what is sent.
@@ -27,6 +27,8 @@ What we are working on, what comes next, and what we are exploring. The order fo
 Ideas move from Exploring to Next when they get votes and are technically possible.
 
 ## Recently shipped
+
+**1.0.94 (December 2026)**: includes 1.0.93, never published on its own. Interrupted downloads keep what was received and continue from the missing piece, for up to 24 hours; a missing piece is looked for in an identical copy of the stream; playback capture stops by itself when the whole video is there, and says what is missing otherwise; free disk space checked before saving; the page reads the video for Vidora when the site refuses the extension but not the page; direct files checked after saving (sound, length); more time for slow servers; clearer messages for Vimeo, Dailymotion and Bunny.
 
 **1.0.92 (December 2026)**: includes 1.0.91, never published on its own. The download button on videos keeps the sound of streams served as separate picture and sound; files with parts the site did not provide are marked incomplete; "Record the playback" offered when a site blocks a download; a pause with a clear message for sites that keep refusing, and a bounded wait on rate limits; one automatic relaunch of stalled HLS downloads; more reliable downloads on several public adult video sites, ads before the video skipped; certificate and proxy failures named; clearer failure messages; fewer duplicated frames from some HLS streams; no rating request in private browsing.
 
