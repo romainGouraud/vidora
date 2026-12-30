@@ -2,12 +2,12 @@
 
 What we are working on, what comes next, and what we are exploring. The order follows your votes: add a 👍 to [Ideas](https://github.com/romainGouraud/vidora/discussions/categories/ideas) and to [site requests](https://github.com/romainGouraud/vidora/issues?q=is%3Aopen+label%3Asite-request+sort%3Areactions-%2B1-desc).
 
-*Last updated: December 27, 2026.*
+*Last updated: December 30, 2026.*
 
 ## In progress
 
 - **Fewer failed downloads, from real failures**: each release starts from the anonymous error reports (no addresses, no file names) and fixes the most frequent causes first.
-- **Microsoft Edge Add-ons**: version 1.0.94 was submitted on December 27, 2026 and is under review; 1.0.92 stays available meanwhile.
+- **Microsoft Edge Add-ons**: version 1.0.94 is available, the same as on Chrome.
 - **The right video, first time**: on pages with several players, previews or separate sound tracks, the card offers the video you came for, with its sound.
 - **Capture while playing**: a clearer "Capture" offer on the in-page button for videos that cannot be fetched directly.
 - **Measuring what matters, privately**: a daily anonymous signal (no identifier, no address) to count active devices and check each fix, with a screen in Settings that shows exactly what is sent.
