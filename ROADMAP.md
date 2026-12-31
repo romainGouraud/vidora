@@ -2,12 +2,12 @@
 
 What we are working on, what comes next, and what we are exploring. The order follows your votes: add a 👍 to [Ideas](https://github.com/romainGouraud/vidora/discussions/categories/ideas) and to [site requests](https://github.com/romainGouraud/vidora/issues?q=is%3Aopen+label%3Asite-request+sort%3Areactions-%2B1-desc).
 
-*Last updated: December 30, 2026.*
+*Last updated: December 31, 2026.*
 
 ## In progress
 
 - **Fewer failed downloads, from real failures**: each release starts from the anonymous error reports (no addresses, no file names) and fixes the most frequent causes first.
-- **Microsoft Edge Add-ons**: version 1.0.94 is available, the same as on Chrome.
+- **Microsoft Edge Add-ons**: version 1.0.95 is under review; 1.0.94 is available.
 - **The right video, first time**: on pages with several players, previews or separate sound tracks, the card offers the video you came for, with its sound.
 - **Capture while playing**: a clearer "Capture" offer on the in-page button for videos that cannot be fetched directly.
 - **Measuring what matters, privately**: a daily anonymous signal (no identifier, no address) to count active devices and check each fix, with a screen in Settings that shows exactly what is sent.
@@ -27,6 +27,8 @@ What we are working on, what comes next, and what we are exploring. The order fo
 Ideas move from Exploring to Next when they get votes and are technically possible.
 
 ## Recently shipped
+
+**1.0.95 (December 2026)**: after a failure, the popup, the button on the page and the download centre show the same next step; vertical videos in their full quality; several formats of one film on one card; videos already open found right after installation; a pasted link picks the video of the page, not its background; no "Done" without a file on a full disk; videos still waiting when the browser closes keep their place for 24 hours and start on their own; a recording whose quality changes is saved whole; expired Vimeo links renewed; the name you typed is kept when the link is renewed; a regression of 1.0.94 fixed (videos not found on pages with a link inside a drawing); reports from a private window never name a site.
 
 **1.0.94 (December 2026)**: includes 1.0.93, never published on its own. Interrupted downloads keep what was received and continue from the missing piece, for up to 24 hours; a missing piece is looked for in an identical copy of the stream; playback capture stops by itself when the whole video is there, and says what is missing otherwise; free disk space checked before saving; the page reads the video for Vidora when the site refuses the extension but not the page; direct files checked after saving (sound, length); more time for slow servers; clearer messages for Vimeo, Dailymotion and Bunny.
 
